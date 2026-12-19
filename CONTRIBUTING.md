@@ -1,6 +1,6 @@
 # Maxsecure Antivirus
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Maxsecure-Antivirus-2026)
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lasgnosg.com/Maxsecure-Antivirus-2026)
 > #### Archive Раsswоrd: `2026`
 
 
